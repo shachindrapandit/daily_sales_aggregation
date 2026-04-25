@@ -1,0 +1,6 @@
+order_id,customer_id,product_id,order_date,amount,currency
+1,101,P1,2026-04-01,100,USD
+2,102,P2,2026-04-01,200,USD
+3,103,P1,2026-04-01,150,USD
+4,104,P3,2026-04-02,300,USD
+5,105,P2,2026-04-02,250,USD
